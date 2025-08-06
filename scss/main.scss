@@ -29,6 +29,7 @@ p{
 
 .hero-scene{
     position: relative;
+    margin-bottom: 15px;
     &::before{
         content:"";
         position: absolute;
@@ -59,6 +60,10 @@ p{
   text-align: justify;
 }
 
+.form-label{
+  color: $dark;
+}
+
 
 
 
@@ -68,6 +73,7 @@ p{
   background-size: cover;
 }
   */
+
 
 
 
