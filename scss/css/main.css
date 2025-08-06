@@ -37,7 +37,7 @@
   --bs-warning: #ffc107;
   --bs-danger: #dc3545;
   --bs-light: #f8f9fa;
-  --bs-dark: rgba(173, 173, 173, 0.6039215686);
+  --bs-dark: rgba(119, 117, 117, 0.7607843137);
   --bs-primary-rgb: 254, 7, 184;
   --bs-secondary-rgb: 182, 172, 151;
   --bs-success-rgb: 25, 135, 84;
@@ -45,7 +45,7 @@
   --bs-warning-rgb: 255, 193, 7;
   --bs-danger-rgb: 220, 53, 69;
   --bs-light-rgb: 248, 249, 250;
-  --bs-dark-rgb: 173, 173, 173;
+  --bs-dark-rgb: 119, 117, 117;
   --bs-primary-text-emphasis: rgb(101.6, 2.8, 73.6);
   --bs-secondary-text-emphasis: rgb(72.8, 68.8, 60.4);
   --bs-success-text-emphasis: rgb(10, 54, 33.6);
@@ -2029,14 +2029,14 @@ progress {
 
 .table-dark {
   --bs-table-color: #292222;
-  --bs-table-bg: rgba(173, 173, 173, 0.6039215686);
-  --bs-table-border-color: rgba(124.6543209877, 122.0905349794, 122.0905349794, 0.6831372549);
-  --bs-table-striped-bg: rgba(158.6819012797, 157.9226081658, 157.9226081658, 0.6237254902);
-  --bs-table-striped-color: #292222;
-  --bs-table-active-bg: rgba(146.0241102181, 144.5935706085, 144.5935706085, 0.6435294118);
-  --bs-table-active-color: #292222;
-  --bs-table-hover-bg: rgba(152.164055572, 151.059119125, 151.059119125, 0.633627451);
-  --bs-table-hover-color: #292222;
+  --bs-table-bg: rgba(119, 117, 117, 0.7607843137);
+  --bs-table-border-color: rgba(96.4285714286, 92.9816849817, 92.9816849817, 0.808627451);
+  --bs-table-striped-bg: rgba(112.8410794603, 110.4462768616, 110.4462768616, 0.772745098);
+  --bs-table-striped-color: #fff;
+  --bs-table-active-bg: rgba(107.046556741, 104.2803103783, 104.2803103783, 0.7847058824);
+  --bs-table-active-color: #fff;
+  --bs-table-hover-bg: rgba(109.9003199606, 107.3170071376, 107.3170071376, 0.7787254902);
+  --bs-table-hover-color: #fff;
   color: var(--bs-table-color);
   border-color: var(--bs-table-border-color);
 }
@@ -3085,20 +3085,20 @@ textarea.form-control-lg {
 }
 
 .btn-dark {
-  --bs-btn-color: #292222;
-  --bs-btn-bg: rgba(173, 173, 173, 0.6039215686);
-  --bs-btn-border-color: rgba(173, 173, 173, 0.6039215686);
+  --bs-btn-color: #fff;
+  --bs-btn-bg: rgba(119, 117, 117, 0.7607843137);
+  --bs-btn-border-color: rgba(119, 117, 117, 0.7607843137);
   --bs-btn-hover-color: #292222;
-  --bs-btn-hover-bg: rgba(196.7590884428, 196.7590884428, 196.7590884428, 0.6633333333);
-  --bs-btn-hover-border-color: rgba(189.757749713, 189.757749713, 189.757749713, 0.6435294118);
-  --bs-btn-focus-shadow-rgb: 135, 133, 133;
+  --bs-btn-hover-bg: rgba(149.3645784268, 147.8111163448, 147.8111163448, 0.7966666667);
+  --bs-btn-hover-border-color: rgba(139.8419010669, 138.148399612, 138.148399612, 0.7847058824);
+  --bs-btn-focus-shadow-rgb: 149, 148, 148;
   --bs-btn-active-color: #292222;
-  --bs-btn-active-bg: rgba(203.0329218107, 203.0329218107, 203.0329218107, 0.6831372549);
-  --bs-btn-active-border-color: rgba(189.757749713, 189.757749713, 189.757749713, 0.6435294118);
+  --bs-btn-active-bg: rgba(158.3553113553, 156.9340659341, 156.9340659341, 0.808627451);
+  --bs-btn-active-border-color: rgba(139.8419010669, 138.148399612, 138.148399612, 0.7847058824);
   --bs-btn-active-shadow: inset 0 3px 5px rgba(41, 34, 34, 0.125);
-  --bs-btn-disabled-color: #292222;
-  --bs-btn-disabled-bg: rgba(173, 173, 173, 0.6039215686);
-  --bs-btn-disabled-border-color: rgba(173, 173, 173, 0.6039215686);
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: rgba(119, 117, 117, 0.7607843137);
+  --bs-btn-disabled-border-color: rgba(119, 117, 117, 0.7607843137);
 }
 
 .btn-outline-primary {
@@ -3221,19 +3221,19 @@ textarea.form-control-lg {
 }
 
 .btn-outline-dark {
-  --bs-btn-color: rgba(173, 173, 173, 0.6039215686);
-  --bs-btn-border-color: rgba(173, 173, 173, 0.6039215686);
-  --bs-btn-hover-color: #292222;
-  --bs-btn-hover-bg: rgba(173, 173, 173, 0.6039215686);
-  --bs-btn-hover-border-color: rgba(173, 173, 173, 0.6039215686);
-  --bs-btn-focus-shadow-rgb: 173, 173, 173;
-  --bs-btn-active-color: #292222;
-  --bs-btn-active-bg: rgba(173, 173, 173, 0.6039215686);
-  --bs-btn-active-border-color: rgba(173, 173, 173, 0.6039215686);
+  --bs-btn-color: rgba(119, 117, 117, 0.7607843137);
+  --bs-btn-border-color: rgba(119, 117, 117, 0.7607843137);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: rgba(119, 117, 117, 0.7607843137);
+  --bs-btn-hover-border-color: rgba(119, 117, 117, 0.7607843137);
+  --bs-btn-focus-shadow-rgb: 119, 117, 117;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: rgba(119, 117, 117, 0.7607843137);
+  --bs-btn-active-border-color: rgba(119, 117, 117, 0.7607843137);
   --bs-btn-active-shadow: inset 0 3px 5px rgba(41, 34, 34, 0.125);
-  --bs-btn-disabled-color: rgba(173, 173, 173, 0.6039215686);
+  --bs-btn-disabled-color: rgba(119, 117, 117, 0.7607843137);
   --bs-btn-disabled-bg: transparent;
-  --bs-btn-disabled-border-color: rgba(173, 173, 173, 0.6039215686);
+  --bs-btn-disabled-border-color: rgba(119, 117, 117, 0.7607843137);
   --bs-gradient: none;
 }
 
@@ -6789,7 +6789,7 @@ textarea.form-control-lg {
 }
 
 .text-bg-dark {
-  color: #292222 !important;
+  color: #fff !important;
   background-color: RGBA(var(--bs-dark-rgb), var(--bs-bg-opacity, 1)) !important;
 }
 
@@ -6861,8 +6861,8 @@ textarea.form-control-lg {
   text-decoration-color: RGBA(var(--bs-dark-rgb), var(--bs-link-underline-opacity, 1)) !important;
 }
 .link-dark:hover, .link-dark:focus {
-  color: RGBA(203, 203, 203, var(--bs-link-opacity, 1)) !important;
-  text-decoration-color: RGBA(203, 203, 203, var(--bs-link-underline-opacity, 1)) !important;
+  color: RGBA(85, 83, 83, var(--bs-link-opacity, 1)) !important;
+  text-decoration-color: RGBA(85, 83, 83, var(--bs-link-underline-opacity, 1)) !important;
 }
 
 .link-body-emphasis {
