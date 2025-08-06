@@ -11901,6 +11901,10 @@ p {
   justify-content: center;
 }
 
+.text-justify {
+  text-align: justify;
+}
+
 /*
 .hero-scene{
   background-image: url(../images/restoHeroScene.jpg);
