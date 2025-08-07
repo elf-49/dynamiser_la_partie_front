@@ -11914,6 +11914,15 @@ p {
   color: rgba(119, 117, 117, 0.7607843137);
 }
 
+h4, .h4 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+}
+
+body {
+  background-color: rgb(183, 195, 198);
+}
+
 /*
 .hero-scene{
   background-image: url(../images/restoHeroScene.jpg);
