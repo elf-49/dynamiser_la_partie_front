@@ -4,12 +4,17 @@ export const allRoutes = [
     new Route("/", "Accueil", "/pages/home.html"),
     // ajout d'une autre page html et un fichier js
 
-    new Route("/signin", "Connexion", "/pages/signin.html"),
-    new Route("/signup", "Inscription", "/pages/signup.html"),
-    new Route("/editpassword", "Mot de passe oublié", "/pages/editpassword.html"),
-    new Route("/account", "Mon compte", "/pages/account.html"),
+    //pages relatives à l'authentification
+    new Route("/signin", "Connexion", "/pages/auth/signin.html"),
+    new Route("/signup", "Inscription", "/pages/auth/signup.html", "/js/auth/signup.js"),
+    new Route("/editpassword", "Mot de passe oublié", "/pages/auth/editpassword.html"),
+    new Route("/account", "Mon compte", "/pages/auth/account.html"),
    
-    new Route("/covoiturages", "Covoiturages", "/pages/covoiturages.html"),
+    //pages relatives aux covoiturages
+    new Route("/covoiturages", "Covoiturages", "/pages/covoiturages/tousmescovoiturages.html"),
+    new Route("/reserver", "Réserver un Covoiturages", "/pages/covoiturages/reserver.html"),
+
+
     new Route("/connexion", "Connexion", "/pages/connexion.html"),
     new Route("/contacts", "Contact", "/pages/contacts.html"),
 

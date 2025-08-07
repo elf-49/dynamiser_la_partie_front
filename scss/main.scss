@@ -12,7 +12,7 @@ html{
 }
 
 main{
-  margin-bottom: 250px;
+  margin-bottom: 270px;
 }
 
 footer.footer{
@@ -75,6 +75,14 @@ h4{
 
 body {
    background-color: rgb(183, 195, 198);
+}
+
+.allcovoiturages{
+    a{
+        display: block;
+        color: $black;
+        padding:10px;
+    }
 }
 
 
