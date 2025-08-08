@@ -5,7 +5,7 @@ export const allRoutes = [
     // ajout d'une autre page html et un fichier js
 
     //pages relatives à l'authentification
-    new Route("/signin", "Connexion", "/pages/auth/signin.html"),
+    new Route("/signin", "Connexion", "/pages/auth/signin.html","/js/auth/signin.js"),
     new Route("/signup", "Inscription", "/pages/auth/signup.html", "/js/auth/signup.js"),
     new Route("/editpassword", "Mot de passe oublié", "/pages/auth/editpassword.html"),
     new Route("/account", "Mon compte", "/pages/auth/account.html"),
