@@ -56,7 +56,7 @@ const LoadContentPage = async () => {
 
 
   //afficher et masquer les éléments en fonction du rôle
-  //showAndHideElementsForRoles();
+  showAndHideElementsForRoles();
 };
 
 // Fonction pour gérer les événements de routage (clic sur les liens)

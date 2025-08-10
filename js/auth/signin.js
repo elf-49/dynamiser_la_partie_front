@@ -17,12 +17,12 @@ function checkCredentials() {
         alert("vous etes connecté");
 
         //Il faudra récupérer le vrai token
-        const token = "lkjsdngfljsqdnglkjsdbglkjqskjgkfjgbqslkfdgbskldfgdfgsdgf";
+        //const token = "lkjsdngfljsqdnglkjsdbglkjqskjgkfjgbqslkfdgbskldfgdfgsdgf";
         //placer ce token en cookie
-        setToken(token);
+        //setToken(token);
 
         //gerer le role admin
-        //setCookie(RoleCookieName , "admin", 1);
+        setCookie(RoleCookieName , "admin", 2);
        
         //ligne a tester
         //window.location.reload();

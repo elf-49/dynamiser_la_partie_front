@@ -6,24 +6,23 @@
 //fonctions spécifiques pour la connexion
 //et mettre le token dans un cookie
 const tokenCookieName = "accesstoken";
-//const RoleCookieName = "role"; 
+const RoleCookieName = "role"; 
 //pour le role de l'utilisateur
 const signoutBtn = document.getElementById("signout-btn");
 
 signoutBtn.addEventListener("click", signout);
 
 //recupere le cookie du role
-/*
 function getRole() {
     return getCookie(RoleCookieName);
 }
-*/
+
 
 //efface le cookie de connexion
 function signout() {
     //efface le cookie
     eraseCookie(tokenCookieName);
-    //eraseCookie(RoleCookieName);
+    eraseCookie(RoleCookieName);
     window.location.reload();
 }
 
@@ -82,14 +81,14 @@ function isConnected() {
 
 //test pour savoir si je suis connecté
 //c'est une modale ???
-
+/*
 if(isConnected()) {
     alert("Je suis connecté");
 } 
 else {
     alert("Je ne suis pas connecté");
 }
-
+*/
 
 //commentaire de la video, le code présent ici sera
 //executé au chargement de chaque page
@@ -113,6 +112,7 @@ function showAndHideElementsForRoles() {
     //cette boucle parcours tous les éléments html qui ont l'attribut data-show
     allElementsToEdit.forEach((element) => {
         switch(element.dataset.show) {
+            //dataset contien les elements html avec l'attribut data-show
             case 'disconnected':
                 if(userConnected) {
                     element.classList.add("d-none");
