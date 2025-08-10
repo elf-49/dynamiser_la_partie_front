@@ -11919,6 +11919,13 @@ h4, .h4 {
   font-size: 15px;
 }
 
+h3, .h3 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 18px;
+  margin-top: 10px;
+  color: red;
+}
+
 body {
   background-color: rgb(183, 195, 198);
 }
