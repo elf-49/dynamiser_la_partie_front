@@ -6,6 +6,7 @@ const mailInput = document.getElementById("EmailInput");
 const passwordInput = document.getElementById("PasswordInput");
 const btnSignin = document.getElementById("btnSignin");
 
+
 btnSignin.addEventListener("click", checkCredentials);
 
 function checkCredentials() {
@@ -17,14 +18,15 @@ function checkCredentials() {
 
         //Il faudra récupérer le vrai token
         const token = "lkjsdngfljsqdnglkjsdbglkjqskjgkfjgbqslkfdgbskldfgdfgsdgf";
-        
         //placer ce token en cookie
         setToken(token);
 
         //gerer le role admin
-        //setCookie(RoleCookieName, "admin", 7);
-
-        window.location.replace("/");
+        //setCookie(RoleCookieName , "admin", 1);
+       
+        //ligne a tester
+        //window.location.reload();
+        //window.location.replace("/");
         //redirection vers la page d'accueil
     }
     else {

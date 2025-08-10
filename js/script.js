@@ -6,40 +6,39 @@
 //fonctions spécifiques pour la connexion
 //et mettre le token dans un cookie
 const tokenCookieName = "accesstoken";
-
-const RoleCookieName = "role";
-
-//gerer la deconnexion
+//const RoleCookieName = "role"; 
+//pour le role de l'utilisateur
 const signoutBtn = document.getElementById("signout-btn");
-//recupere le bouton deconnexion
+
 signoutBtn.addEventListener("click", signout);
 
 //recupere le cookie du role
+/*
 function getRole() {
     return getCookie(RoleCookieName);
 }
+*/
 
 //efface le cookie de connexion
 function signout() {
     //efface le cookie
     eraseCookie(tokenCookieName);
-    //recharge la page sur laquelle j'etais avant la deconnexion
-    
-    eraseCookie(RoleCookieName);
+    //eraseCookie(RoleCookieName);
     window.location.reload();
 }
 
 function setToken(token) {
-    setCookie(tokenCookieName, token, 7); // 7 jours de validité
+    setCookie(tokenCookieName, token, 7); 
+    // 7 jours de validité du cookie
+    // la connexion sera valide 7 jours
 }
 
 function getToken() {
     return getCookie(tokenCookieName); 
 }
 
-
-
-//des methodes pour gerer les cookies
+//3 methodes pour gerer les cookies
+//setCookie, getCookie, eraseCookie
 //en fait ces methodes gérent les chaines de caractères des cookies 
 //voir le cours
 //cela evite de gérer soit meme le parse etc...
@@ -70,6 +69,7 @@ function eraseCookie(name) {
 }
 
 
+
 //utilisateur connecté ou non
 function isConnected() {
     if(getToken() == null || getToken() == undefined) {
@@ -81,6 +81,8 @@ function isConnected() {
 }
 
 //test pour savoir si je suis connecté
+//c'est une modale ???
+
 if(isConnected()) {
     alert("Je suis connecté");
 } 
@@ -88,10 +90,12 @@ else {
     alert("Je ne suis pas connecté");
 }
 
+
 //commentaire de la video, le code présent ici sera
 //executé au chargement de chaque page
 //question, le script.js en entier???
 
+//les différents roles
 /*
 disconnected (utilisateur)
 connected (admin ou client)
@@ -106,6 +110,7 @@ function showAndHideElementsForRoles() {
 
     let allElementsToEdit = document.querySelectorAll('[data-show]');
 
+    //cette boucle parcours tous les éléments html qui ont l'attribut data-show
     allElementsToEdit.forEach((element) => {
         switch(element.dataset.show) {
             case 'disconnected':
